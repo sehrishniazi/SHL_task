@@ -85,9 +85,9 @@ Stateless conversational endpoint. Takes full conversation history, returns next
 ```json
 {
   "messages": [
-    {"role": "user", "content": "Hiring a Java developer who works with stakeholders"},
-    {"role": "assistant", "content": "What is the seniority level?"},
-    {"role": "user", "content": "Mid-level, around 4 years"}
+    {"role": "user", "content": "I need assessments for hiring a Java developer"},
+    {"role": "assistant", "content": "To recommend the right assessments, I need a few details. What seniority level is the Java developer position? Junior, mid, or senior? What specific skills matter most for this role, such as Core Java, Spring, or other Java frameworks?"},
+    {"role": "user", "content": "Senior level, 5+ years. Core Java, Spring, SQL, and AWS."}
   ]
 }
 ```
@@ -95,10 +95,33 @@ Stateless conversational endpoint. Takes full conversation history, returns next
 **Response:**
 ```json
 {
-  "reply": "Got it. Here are assessments that fit a mid-level Java dev.",
+  "reply": "For a senior Java developer with 5+ years of experience, I recommend the following assessments: Core Java (Advanced Level) (New) to test their Core Java skills, Spring (New) to assess their knowledge of the Spring framework, SQL (New) to evaluate their SQL skills, and Amazon Web Services (AWS) Development (New) to gauge their understanding of AWS. Additionally, SHL Verify Interactive G+ can be used to assess their problem-solving and critical thinking abilities.",
   "recommendations": [
-    {"name": "Core Java (New)", "url": "https://www.shl.com/...", "test_type": "K"},
-    {"name": "OPQ32r", "url": "https://www.shl.com/...", "test_type": "P"}
+    {
+      "name": "Core Java (Advanced Level) (New)",
+      "url": "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+      "test_type": "K"
+    },
+    {
+      "name": "Spring (New)",
+      "url": "https://www.shl.com/products/product-catalog/view/spring-new/",
+      "test_type": "K"
+    },
+    {
+      "name": "SQL (New)",
+      "url": "https://www.shl.com/products/product-catalog/view/sql-new/",
+      "test_type": "K"
+    },
+    {
+      "name": "Amazon Web Services (AWS) Development (New)",
+      "url": "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+      "test_type": "K"
+    },
+    {
+      "name": "SHL Verify Interactive G+",
+      "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+      "test_type": "A"
+    }
   ],
   "end_of_conversation": false
 }
