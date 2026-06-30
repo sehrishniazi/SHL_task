@@ -171,14 +171,6 @@ Stateless conversational endpoint. Takes full conversation history, returns next
 3. Build Command: `pip install -r requirements.txt`
 4. Start Command: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
 5. Add env var: `GROQ_API_KEY`
-
-### Railway
-
-1. Push to GitHub
-2. Deploy from GitHub on [railway.app](https://railway.app)
-3. Add env var: `GROQ_API_KEY`
-4. Enable Public Network
-
-## License
+6. Live link: https://shl-task-5lvr.onrender.com/docs
 
 MIT
